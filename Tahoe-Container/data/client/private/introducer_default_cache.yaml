@@ -1,0 +1,14 @@
+- ann:
+    anonymous-storage-FURL: pb://smvi4j4mnv5gbnfnjljmeglujwcb6izf@tcp:127.0.0.1:38139/eukuqvvvqs67pnrobf4hg4del3t65tow
+    anonymous-storage-NURLs:
+    - pb://aqkR9mhB5UFZZpL5NkugWtwMUS6vHozxK6i7KP3n7RU@127.0.0.1:38139/eukuqvvvqs67pnrobf4hg4del3t65tow#v=1
+    app-versions: []
+    my-version: tahoe-lafs/1.20.0
+    nickname: ''
+    nonce: zsw55wzf4wcvazb3faccxe4rofdmenvd2gkwghkduemcg6eybjfq
+    oldest-supported: 1.0.0
+    permutation-seed-base32: obuhkndjo5sdo2tzorrw4zdinf3dg5lynfrxoytkonrxoy3gnjytoytcpbtwgmtsobutoztfgy3xizddnrqq
+    seqnum: 14
+    service-name: storage
+    version: 0
+  key_s: v0-phu4iwd7jytcndhiv3uxicwbjscwcfjq7bbxgc2rpi7fe67tdcla
